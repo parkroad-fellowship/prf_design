@@ -21,7 +21,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// When both are provided, `colorScheme` wins; when neither is, the
 /// hand-authored PRF scheme for that brightness is used.
 class PRFTheme {
-  PRFTheme._();
+  new _();
 
   /// Builds a light [ThemeData]. Pass [colors] (base colours) or [colorScheme]
   /// (full scheme) to bring your own palette; otherwise the hand-authored PRF
@@ -574,12 +574,7 @@ class PRFTheme {
 /// [PRFTheme.dark]. Any role left null keeps the hand-authored PRF value.
 /// On-colours and container roles are derived by the theme from these colours.
 class PRFBaseColors {
-  const PRFBaseColors({
-    this.primary,
-    this.secondary,
-    this.tertiary,
-    this.error,
-  });
+  const new({this.primary, this.secondary, this.tertiary, this.error});
 
   /// Primary brand colour.
   final Color? primary;

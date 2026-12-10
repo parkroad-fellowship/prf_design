@@ -41,7 +41,7 @@ enum PRFButtonVariant {
 /// )
 /// ```
 class PRFButton extends StatelessWidget {
-  const PRFButton({
+  const new({
     required this.onPressed,
     required this.title,
     this.variant = PRFButtonVariant.primary,

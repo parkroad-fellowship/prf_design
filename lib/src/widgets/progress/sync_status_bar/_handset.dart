@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/progress/sync_status_bar/_shared.dart';
 /// Handset layout for PRFSyncStatusBar: text block with full-width actions
 /// underneath. Internal — prefer the parent widget.
 class PRFSyncStatusBarHandset extends StatelessWidget {
-  const PRFSyncStatusBarHandset({required this.data, super.key});
+  const new({required this.data, super.key});
 
   final SyncStatusData data;
 

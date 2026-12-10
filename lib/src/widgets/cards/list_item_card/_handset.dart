@@ -7,7 +7,7 @@ import 'package:prf_design/src/widgets/cards/list_item_card/_shared.dart';
 /// The status chip sits under the title so the title keeps most of the
 /// narrow row width.
 class PRFListItemCardHandset extends StatelessWidget {
-  const PRFListItemCardHandset({required this.data, super.key});
+  const new({required this.data, super.key});
 
   final ListItemCardData data;
 

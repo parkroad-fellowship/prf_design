@@ -9,7 +9,7 @@ import 'package:prf_design/src/widgets/media/media_grid/_tablet.dart';
 /// are built via [itemBuilder] with staggered entrance animations.
 /// Renders 2 columns on handset and 3 columns on tablet.
 class PRFMediaGrid extends StatelessWidget {
-  const PRFMediaGrid({
+  const new({
     required this.itemCount,
     required this.itemBuilder,
     this.onAdd,

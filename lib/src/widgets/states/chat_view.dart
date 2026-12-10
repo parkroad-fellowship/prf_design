@@ -26,7 +26,7 @@ import 'package:prf_design/src/widgets/_index.dart';
 /// )
 /// ```
 class PRFChatView<T> extends StatelessWidget {
-  const PRFChatView({
+  const new({
     required this.title,
     required this.messages,
     required this.messageBuilder,

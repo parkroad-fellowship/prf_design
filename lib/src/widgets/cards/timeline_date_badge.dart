@@ -25,7 +25,7 @@ import 'package:prf_design/src/theme/tokens/prf_spacing_tokens.dart';
 /// )
 /// ```
 class PRFTimelineDateBadge extends StatelessWidget {
-  const PRFTimelineDateBadge({
+  const new({
     required this.startDate,
     required this.statusColor,
     this.endDate,

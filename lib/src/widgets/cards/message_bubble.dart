@@ -17,7 +17,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFMessageBubble extends StatelessWidget {
-  const PRFMessageBubble({
+  const new({
     required this.message,
     required this.timestamp,
     required this.isIncoming,

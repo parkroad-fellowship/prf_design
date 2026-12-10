@@ -19,7 +19,7 @@ import 'package:prf_design/src/widgets/states/reply_status/_tablet.dart';
 /// )
 /// ```
 class ReplyStatusView extends StatelessWidget {
-  const ReplyStatusView({
+  const new({
     required this.onStatusSelected,
     required this.unreadLabel,
     required this.repliedLabel,

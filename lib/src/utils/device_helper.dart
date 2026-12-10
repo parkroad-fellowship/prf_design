@@ -7,7 +7,7 @@ enum DeviceType { phone, tablet, desktop }
 /// Device-related utilities.
 class DeviceHelper {
   // Private constructor to prevent instantiation
-  DeviceHelper._();
+  new _();
 
   /// Get scale factor based on device type and screen size
   static double getScaleFactor({

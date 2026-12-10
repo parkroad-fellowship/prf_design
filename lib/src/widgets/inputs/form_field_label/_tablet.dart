@@ -3,7 +3,7 @@ import 'package:prf_design/src/widgets/inputs/form_field_label/_shared.dart';
 
 /// Tablet layout for PRFFormFieldLabel. Internal — prefer the parent widget.
 class PRFFormFieldLabelTablet extends StatelessWidget {
-  const PRFFormFieldLabelTablet({
+  const new({
     required this.label,
     super.key,
     this.isRequired,

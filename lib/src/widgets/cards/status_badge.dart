@@ -18,7 +18,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFStatusBadge extends StatelessWidget {
-  const PRFStatusBadge({
+  const new({
     required this.label,
     required this.color,
     super.key,

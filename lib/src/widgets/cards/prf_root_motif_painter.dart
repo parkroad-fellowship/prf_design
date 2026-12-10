@@ -23,7 +23,7 @@ import 'package:material_ui/material_ui.dart';
 /// )
 /// ```
 class PRFRootMotifPainter extends CustomPainter {
-  const PRFRootMotifPainter({
+  const new({
     this.stemColor = const Color(0x24FFFFFF),
     this.nodeColor = const Color(0x8C9DE35D),
     this.faintNodeColor = const Color(0x38FFFFFF),

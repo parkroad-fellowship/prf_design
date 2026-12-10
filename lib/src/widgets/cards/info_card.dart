@@ -15,7 +15,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFInfoCard extends StatelessWidget {
-  const PRFInfoCard({
+  const new({
     required this.icon,
     required this.label,
     required this.value,

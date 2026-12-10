@@ -9,7 +9,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// PRFLinearProgressIndicator(value: 0.6, borderRadius: 4)
 /// ```
 class PRFLinearProgressIndicator extends StatelessWidget {
-  const PRFLinearProgressIndicator({
+  const new({
     super.key,
     this.color,
     this.value,

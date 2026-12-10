@@ -25,7 +25,7 @@ import 'package:prf_design/src/theme/_index.dart';
 /// crash inside hosts that only provide Flutter's (e.g.
 /// `showModalBottomSheet`).
 class PRFPhoneInput extends StatelessWidget {
-  const PRFPhoneInput({
+  const new({
     required this.hintText,
     required this.controller,
     super.key,

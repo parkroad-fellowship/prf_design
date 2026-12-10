@@ -6,7 +6,7 @@ import 'package:prf_design/src/theme/colors/prf_colors.dart';
 /// Fonts ship offline (declared as a Flutter font family in `pubspec.yaml`),
 /// so no runtime network fetching occurs.
 class PRFTextTheme {
-  PRFTextTheme._();
+  new _();
 
   /// Public helper kept for consumer compatibility.
   static TextTheme getLightTheme({required double scaleFactor}) => build(

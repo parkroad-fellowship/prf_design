@@ -42,7 +42,7 @@ const String kPRFErrorDefaultRetryLabel = 'Try again';
 /// PRFErrorView.inline(onRetry: _reloadSection)
 /// ```
 class PRFErrorView extends StatelessWidget {
-  const PRFErrorView({
+  const new({
     required this.failure,
     this.onRetry,
     this.compact = false,
@@ -56,7 +56,7 @@ class PRFErrorView extends StatelessWidget {
   /// Defaults to the title "Something went wrong" and the message
   /// "Check your connection and try again." — pass localised strings to
   /// override. Always shows the retry button when [onRetry] is set.
-  PRFErrorView.inline({
+  new inline({
     String this.title = kPRFErrorDefaultTitle,
     String message = kPRFErrorDefaultMessage,
     this.onRetry,
@@ -66,7 +66,7 @@ class PRFErrorView extends StatelessWidget {
        compact = true;
 
   /// Create an error view from a message string.
-  factory PRFErrorView.fromMessage({
+  factory fromMessage({
     required String message,
     VoidCallback? onRetry,
     bool compact = false,
@@ -85,7 +85,7 @@ class PRFErrorView extends StatelessWidget {
   }
 
   /// Create an error view from a PRFFailure.
-  factory PRFErrorView.fromFailure({
+  factory fromFailure({
     required PRFFailure failure,
     VoidCallback? onRetry,
     bool compact = false,

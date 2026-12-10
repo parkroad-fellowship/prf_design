@@ -6,11 +6,7 @@ import 'package:prf_design/src/widgets/dialogs/media_source_sheet/media_source_s
 /// Handset layout for PRFMediaSourceSheet: full-width stacked rows.
 /// Internal — prefer the parent widget.
 class PRFMediaSourceSheetHandset extends StatelessWidget {
-  const PRFMediaSourceSheetHandset({
-    required this.options,
-    required this.onSelected,
-    super.key,
-  });
+  const new({required this.options, required this.onSelected, super.key});
 
   final List<MediaSourceOption> options;
   final ValueChanged<PRFMediaSource> onSelected;

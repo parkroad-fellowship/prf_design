@@ -30,7 +30,7 @@ import 'package:prf_design/src/widgets/cards/list_item_card/_tablet.dart';
 /// )
 /// ```
 class PRFListItemCard extends StatelessWidget {
-  const PRFListItemCard({
+  const new({
     required this.title,
     required this.icon,
     this.subtitle,

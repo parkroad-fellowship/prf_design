@@ -5,7 +5,7 @@ import 'package:prf_design/src/widgets/states/category_chips/_shared.dart';
 
 /// Tablet layout for PRFCategoryChips. Internal — prefer the parent widget.
 class PRFCategoryChipsTablet<T> extends StatelessWidget {
-  const PRFCategoryChipsTablet({
+  const new({
     required this.categories,
     required this.onCategorySelected,
     required this.labelBuilder,

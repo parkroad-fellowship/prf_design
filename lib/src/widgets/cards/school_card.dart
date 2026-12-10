@@ -16,7 +16,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFSchoolCard extends StatelessWidget {
-  const PRFSchoolCard({
+  const new({
     required this.schoolName,
     required this.address,
     required this.onTap,

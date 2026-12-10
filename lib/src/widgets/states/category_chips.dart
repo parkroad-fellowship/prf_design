@@ -19,7 +19,7 @@ import 'package:prf_design/src/widgets/states/category_chips/_tablet.dart';
 /// )
 /// ```
 class PRFCategoryChips<T> extends StatelessWidget {
-  const PRFCategoryChips({
+  const new({
     required this.categories,
     required this.onCategorySelected,
     required this.labelBuilder,

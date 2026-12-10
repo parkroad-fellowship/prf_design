@@ -17,7 +17,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFMediaTile extends StatelessWidget {
-  const PRFMediaTile({
+  const new({
     required this.url,
     this.isVideo = false,
     this.onTap,

@@ -3,7 +3,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Handset layout for PRFNavBar. Internal — prefer the parent widget.
 class PRFNavBarHandset extends StatelessWidget {
-  const PRFNavBarHandset({
+  const new({
     required this.title,
     required this.centerTitle,
     super.key,

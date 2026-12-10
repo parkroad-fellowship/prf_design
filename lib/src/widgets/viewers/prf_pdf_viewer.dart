@@ -18,7 +18,7 @@ import 'package:prf_design/src/widgets/progress/circular_progress_indicator.dart
 /// await PRFPdfViewer.show(context, bytes: bytes, title: 'Report.pdf');
 /// ```
 class PRFPdfViewer extends StatefulWidget {
-  const PRFPdfViewer({
+  const new({
     required this.bytes,
     required this.title,
     this.errorText = 'Failed to open PDF document.',
@@ -122,7 +122,7 @@ class _PRFPdfViewerState extends State<PRFPdfViewer> {
 }
 
 class _ErrorView extends StatelessWidget {
-  const _ErrorView({required this.message, required this.onRetry});
+  const new({required this.message, required this.onRetry});
 
   final String message;
   final VoidCallback onRetry;

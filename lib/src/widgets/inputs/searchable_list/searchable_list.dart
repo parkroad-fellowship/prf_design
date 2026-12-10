@@ -39,7 +39,7 @@ export '_handset.dart' show PRFSearchableListEntry;
 /// );
 /// ```
 class PRFSearchableList<T> extends StatelessWidget {
-  const PRFSearchableList({
+  const new({
     required this.entries,
     required this.onSelected,
     super.key,
@@ -192,7 +192,7 @@ class PRFSearchableList<T> extends StatelessWidget {
 }
 
 class _PRFSearchableListModalBody<T> extends StatefulWidget {
-  const _PRFSearchableListModalBody({
+  const new({
     required this.entries,
     required this.hintText,
     required this.emptyText,

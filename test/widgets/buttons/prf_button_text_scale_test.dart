@@ -6,9 +6,8 @@ import '../../helpers/button_test_helpers.dart';
 
 Widget _scaled(Widget child, double scale) {
   return MediaQuery(
-    data: const MediaQueryData(
-      size: Size(360, 800),
-    ).copyWith(textScaler: TextScaler.linear(scale)),
+    data: const MediaQueryData(size: Size(360, 800))
+        .copyWith(textScaler: TextScaler.linear(scale)),
     child: buildSubject(child),
   );
 }

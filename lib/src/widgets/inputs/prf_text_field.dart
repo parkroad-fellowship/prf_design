@@ -41,7 +41,7 @@ enum PRFTextFieldType {
 /// )
 /// ```
 class PRFTextField extends StatelessWidget {
-  const PRFTextField({
+  const new({
     required this.hintText,
     required this.controller,
     this.type = PRFTextFieldType.text,

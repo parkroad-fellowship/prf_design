@@ -22,7 +22,7 @@ import 'package:prf_design/src/widgets/states/empty_state/_tablet.dart';
 /// )
 /// ```
 class PRFEmptyView extends StatelessWidget {
-  const PRFEmptyView({
+  const new({
     required this.label,
     required this.description,
     this.icon,

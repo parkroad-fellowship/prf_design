@@ -9,7 +9,7 @@ import 'package:material_ui/material_ui.dart';
 /// PRFCircularProgressIndicator(value: 0.5) // determinate
 /// ```
 class PRFCircularProgressIndicator extends StatelessWidget {
-  const PRFCircularProgressIndicator({
+  const new({
     super.key,
     this.color,
     this.value,

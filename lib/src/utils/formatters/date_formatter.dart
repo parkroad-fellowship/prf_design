@@ -4,7 +4,7 @@ import 'package:timezone/timezone.dart' as tz;
 /// Date and time formatting utilities with timezone support.
 class DateFormatter {
   // Private constructor to prevent instantiation
-  DateFormatter._();
+  new _();
 
   // Cache for timezone locations to improve performance
   static final Map<String, tz.Location> _timezoneCache = {};

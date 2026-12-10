@@ -43,7 +43,7 @@ enum PRFSyncStatus {
 /// )
 /// ```
 class PRFSyncStatusBar extends StatelessWidget {
-  const PRFSyncStatusBar({
+  const new({
     required this.status,
     this.count = 0,
     this.progress,

@@ -3,7 +3,7 @@ import 'package:prf_design/src/widgets/inputs/form_field_label/_shared.dart';
 
 /// Handset layout for PRFFormFieldLabel. Internal — prefer the parent widget.
 class PRFFormFieldLabelHandset extends StatelessWidget {
-  const PRFFormFieldLabelHandset({
+  const new({
     required this.label,
     super.key,
     this.isRequired,

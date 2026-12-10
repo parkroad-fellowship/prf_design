@@ -25,7 +25,7 @@ import 'package:prf_design/src/widgets/navigation/_tablet.dart';
 /// )
 /// ```
 class PRFNavBar extends StatelessWidget {
-  const PRFNavBar({
+  const new({
     required this.title,
     super.key,
     this.onBack,
@@ -108,7 +108,7 @@ class PRFNavBar extends StatelessWidget {
 /// )
 /// ```
 class PRFAppBar extends StatelessWidget implements PreferredSizeWidget {
-  const PRFAppBar({
+  const new({
     required this.title,
     super.key,
     this.onBack,

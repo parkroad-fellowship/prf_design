@@ -19,7 +19,7 @@ import 'package:prf_design/src/widgets/cards/detail_action_card/_tablet.dart';
 /// )
 /// ```
 class PRFDetailActionCard extends StatelessWidget {
-  const PRFDetailActionCard({
+  const new({
     required this.title,
     required this.subtitle,
     super.key,

@@ -3,7 +3,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Tablet layout for PRFDetailActionCard. Prefer the parent widget.
 class PRFDetailActionCardTablet extends StatelessWidget {
-  const PRFDetailActionCardTablet({
+  const new({
     required this.title,
     required this.subtitle,
     this.onTap,

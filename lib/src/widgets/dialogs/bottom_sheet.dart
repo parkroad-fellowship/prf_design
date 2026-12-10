@@ -17,7 +17,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// );
 /// ```
 class PRFBottomSheet extends StatelessWidget {
-  const PRFBottomSheet({
+  const new({
     required this.title,
     required this.child,
     super.key,

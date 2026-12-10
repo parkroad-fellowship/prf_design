@@ -30,7 +30,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFDomainTabSection extends StatefulWidget {
-  const PRFDomainTabSection({
+  const new({
     required this.title,
     required this.tabs,
     required this.children,

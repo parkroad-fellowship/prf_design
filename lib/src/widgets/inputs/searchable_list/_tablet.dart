@@ -8,7 +8,7 @@ const double _tabletMaxWidth = 680;
 /// Tablet layout for `PRFSearchableList`: width-capped with roomier rows.
 /// Internal — prefer the parent widget.
 class PRFSearchableListTablet<T> extends StatelessWidget {
-  const PRFSearchableListTablet({
+  const new({
     required this.entries,
     required this.onSelected,
     super.key,

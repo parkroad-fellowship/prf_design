@@ -14,7 +14,7 @@ import 'package:prf_design/src/widgets/progress/circular_progress_indicator.dart
 /// )
 /// ```
 class PRFTabletHeaderRow extends StatelessWidget {
-  const PRFTabletHeaderRow({
+  const new({
     required this.title,
     super.key,
     this.onBack,

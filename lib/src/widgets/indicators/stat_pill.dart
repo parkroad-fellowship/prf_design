@@ -38,7 +38,7 @@ enum PRFStatPillTone {
 /// )
 /// ```
 class PRFStatPill extends StatelessWidget {
-  const PRFStatPill({
+  const new({
     required this.label,
     required this.value,
     this.icon,

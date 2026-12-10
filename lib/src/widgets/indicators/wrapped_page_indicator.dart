@@ -8,11 +8,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// WrappedPageIndicator(currentPage: _page, pageCount: 5)
 /// ```
 class WrappedPageIndicator extends StatelessWidget {
-  const WrappedPageIndicator({
-    required this.currentPage,
-    required this.pageCount,
-    super.key,
-  });
+  const new({required this.currentPage, required this.pageCount, super.key});
 
   /// The active page (0-based).
   final int currentPage;

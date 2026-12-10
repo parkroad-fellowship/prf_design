@@ -12,7 +12,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFSectionHeader extends StatelessWidget {
-  const PRFSectionHeader({
+  const new({
     required this.title,
     super.key,
     this.subtitle,

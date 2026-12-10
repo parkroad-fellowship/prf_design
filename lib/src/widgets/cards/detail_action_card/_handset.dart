@@ -3,7 +3,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Handset layout for PRFDetailActionCard. Prefer the parent widget.
 class PRFDetailActionCardHandset extends StatelessWidget {
-  const PRFDetailActionCardHandset({
+  const new({
     required this.title,
     required this.subtitle,
     this.onTap,

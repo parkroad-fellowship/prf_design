@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/dialogs/media_source_sheet/media_source_s
 /// Resolved text and icon for one source option.
 @immutable
 class MediaSourceOption {
-  const MediaSourceOption({
+  const new({
     required this.source,
     required this.label,
     required this.description,

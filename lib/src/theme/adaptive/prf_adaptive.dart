@@ -15,7 +15,7 @@ import 'package:prf_design/src/theme/adaptive/prf_breakpoints.dart';
 /// )
 /// ```
 class PRFAdaptive extends StatelessWidget {
-  const PRFAdaptive({
+  const new({
     required this.builder,
     super.key,
     this.handset,

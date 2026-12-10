@@ -5,7 +5,7 @@ import 'package:prf_design/src/widgets/states/error_view/_shared.dart';
 
 /// Tablet layout for PRFErrorView. Internal — prefer the parent widget.
 class PRFErrorViewTablet extends StatelessWidget {
-  const PRFErrorViewTablet({required this.config, super.key});
+  const new({required this.config, super.key});
 
   final ErrorViewConfig config;
 

@@ -13,7 +13,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFTabletSplitScaffold extends StatelessWidget {
-  const PRFTabletSplitScaffold({
+  const new({
     required this.content,
     required this.sidePanel,
     super.key,

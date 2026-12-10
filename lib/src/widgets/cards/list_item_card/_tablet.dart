@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/cards/list_item_card/_shared.dart';
 ///
 /// Wider rows place the status chip inline before the delete button.
 class PRFListItemCardTablet extends StatelessWidget {
-  const PRFListItemCardTablet({required this.data, super.key});
+  const new({required this.data, super.key});
 
   final ListItemCardData data;
 

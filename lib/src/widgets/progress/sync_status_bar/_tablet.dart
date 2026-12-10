@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/progress/sync_status_bar/_shared.dart';
 /// Tablet layout for PRFSyncStatusBar: text block with actions at the
 /// trailing edge. Internal — prefer the parent widget.
 class PRFSyncStatusBarTablet extends StatelessWidget {
-  const PRFSyncStatusBarTablet({required this.data, super.key});
+  const new({required this.data, super.key});
 
   /// Width of the trailing action column.
   static const double _actionsWidth = 240;

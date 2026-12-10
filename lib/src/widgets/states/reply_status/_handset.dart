@@ -4,7 +4,7 @@ import 'package:prf_design/src/widgets/states/reply_status/_shared.dart';
 
 /// Handset layout for ReplyStatusView. Internal — prefer the parent widget.
 class PRFReplyStatusHandset extends StatefulWidget {
-  const PRFReplyStatusHandset({
+  const new({
     required this.onStatusSelected,
     required this.unreadLabel,
     required this.repliedLabel,

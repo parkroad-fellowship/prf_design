@@ -16,7 +16,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// PRFSnackbar.warning(context, 'Low storage space');
 /// ```
 class PRFSnackbar {
-  PRFSnackbar._();
+  new _();
 
   /// Show an **error** snackbar (red, error icon, optional Retry action).
   static void error(
@@ -99,9 +99,8 @@ class PRFSnackbar {
           Expanded(
             child: Text(
               message,
-              style: Theme.of(
-                context,
-              ).textTheme.bodyMedium?.copyWith(color: colors.onColor),
+              style: Theme.of(context).textTheme.bodyMedium
+                  ?.copyWith(color: colors.onColor),
             ),
           ),
         ],

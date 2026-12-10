@@ -4,8 +4,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Manages selection state shared between handset and tablet variants.
 class ReplyStatusState {
-  ReplyStatusState({required bool defaultStatus})
-    : _selectedStatus = defaultStatus;
+  new({required bool defaultStatus}) : _selectedStatus = defaultStatus;
 
   bool _selectedStatus;
   VoidCallback? _rebuild;

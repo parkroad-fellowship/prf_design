@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/states/empty_state/_shared.dart';
 
 /// Tablet layout for PRFEmptyView. Internal — prefer the parent widget.
 class PRFEmptyViewTablet extends StatelessWidget {
-  const PRFEmptyViewTablet({
+  const new({
     required this.label,
     required this.description,
     this.icon,

@@ -5,7 +5,7 @@ import 'package:prf_design/src/widgets/states/error_view/_shared.dart';
 
 /// Handset layout for PRFErrorView. Internal — prefer the parent widget.
 class PRFErrorViewHandset extends StatelessWidget {
-  const PRFErrorViewHandset({required this.config, super.key});
+  const new({required this.config, super.key});
 
   final ErrorViewConfig config;
 

@@ -31,7 +31,7 @@ import 'package:prf_design/src/theme/colors/prf_colors.dart';
 /// `context.statusColors.<status>.foreground`.
 @immutable
 class PRFColorsExtension extends ThemeExtension<PRFColorsExtension> {
-  const PRFColorsExtension({
+  const new({
     required this.navyBlue,
     required this.limeGreen,
     required this.purple,

@@ -19,7 +19,7 @@ import 'package:prf_design/src/widgets/inputs/prf_text_field.dart';
 /// )
 /// ```
 class PRFReplyComposer extends StatelessWidget {
-  const PRFReplyComposer({
+  const new({
     required this.controller,
     required this.hintText,
     required this.isComposing,

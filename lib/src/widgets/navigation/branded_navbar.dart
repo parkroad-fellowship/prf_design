@@ -26,7 +26,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFBrandedNavBar extends StatelessWidget implements PreferredSizeWidget {
-  const PRFBrandedNavBar({
+  const new({
     required this.title,
     super.key,
     this.onBack,

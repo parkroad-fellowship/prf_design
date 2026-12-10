@@ -8,7 +8,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// Resolved inputs shared by the PRFErrorView variants.
 @immutable
 class ErrorViewConfig {
-  const ErrorViewConfig({
+  const new({
     required this.failure,
     required this.title,
     required this.retryLabel,

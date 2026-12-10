@@ -5,7 +5,7 @@ import 'package:intl/intl.dart';
 /// Number formatting utilities for currency, decimals, and file sizes.
 class NumberFormatter {
   // Private constructor to prevent instantiation
-  NumberFormatter._();
+  new _();
 
   /// Format currency amount
   static String formatCash(

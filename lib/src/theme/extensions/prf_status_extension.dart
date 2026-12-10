@@ -14,14 +14,14 @@ import 'package:prf_design/src/theme/tokens/prf_status_tokens.dart';
 /// use [foreground] instead.
 @immutable
 class StatusColorSet {
-  const StatusColorSet({
+  const new({
     required this.main,
     required this.background,
     required this.onColor,
     this._foreground,
   });
 
-  factory StatusColorSet.lerp(StatusColorSet a, StatusColorSet b, double t) {
+  factory lerp(StatusColorSet a, StatusColorSet b, double t) {
     return StatusColorSet(
       main: Color.lerp(a.main, b.main, t)!,
       background: Color.lerp(a.background, b.background, t)!,
@@ -86,7 +86,7 @@ class StatusColorSet {
 /// tints. Both are ≥ 4.5:1 in light and dark.
 @immutable
 class PRFStatusExtension extends ThemeExtension<PRFStatusExtension> {
-  const PRFStatusExtension({
+  const new({
     // Status color sets
     required this.success,
     required this.warning,

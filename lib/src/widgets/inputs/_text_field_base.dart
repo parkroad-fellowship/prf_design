@@ -5,7 +5,7 @@ import 'package:prf_design/src/widgets/inputs/prf_text_field.dart';
 
 /// Shared implementation behind [PRFTextField].
 class PRFTextFieldBase extends StatefulWidget {
-  const PRFTextFieldBase({
+  const new({
     required this.hintText,
     required this.controller,
     required this.type,

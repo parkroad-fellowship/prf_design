@@ -7,7 +7,7 @@ import 'package:prf_design/src/widgets/progress/circular_progress_indicator.dart
 /// Single shared button implementation used by [PRFButton]. Handles
 /// press-scale feedback, loading state and semantics.
 class PRFButtonBase extends StatefulWidget {
-  const PRFButtonBase({
+  const new({
     required this.onPressed,
     required this.title,
     required this.variant,
@@ -122,9 +122,8 @@ class _PRFButtonBaseState extends State<PRFButtonBase> {
       case PRFButtonVariant.outlined:
         return _outlinedStyle(theme);
       case PRFButtonVariant.text:
-        return _outlinedStyle(
-          theme,
-        ).copyWith(side: WidgetStateProperty.all(BorderSide.none));
+        return _outlinedStyle(theme)
+            .copyWith(side: WidgetStateProperty.all(BorderSide.none));
     }
   }
 

@@ -20,7 +20,7 @@ import 'package:prf_design/src/widgets/cards/prf_root_motif_painter.dart';
 /// )
 /// ```
 class PRFBrandPanel extends StatelessWidget {
-  const PRFBrandPanel({
+  const new({
     required this.children,
     super.key,
     this.outerPadding = const EdgeInsets.all(PRFSpacingTokens.lg),
@@ -86,7 +86,7 @@ class PRFBrandPanel extends StatelessWidget {
 
 /// Uppercase micro-heading used inside [PRFBrandPanel] sections.
 class PRFPanelSectionLabel extends StatelessWidget {
-  const PRFPanelSectionLabel(this.label, {super.key});
+  const new(this.label, {super.key});
 
   /// Label text; rendered uppercase in navy100.
   final String label;

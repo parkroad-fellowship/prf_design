@@ -1,7 +1,7 @@
 import 'package:flutter/services.dart';
 
 class PRFLeadingCapitalizationFormatter extends TextInputFormatter {
-  const PRFLeadingCapitalizationFormatter();
+  const new();
 
   @override
   TextEditingValue formatEditUpdate(

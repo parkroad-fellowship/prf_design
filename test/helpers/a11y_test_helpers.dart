@@ -6,9 +6,8 @@ import 'package:prf_design/prf_design.dart';
 Widget buildScaledSubject(Widget child, {double scale = 2}) {
   return MaterialApp(
     builder: (context, app) => MediaQuery(
-      data: MediaQuery.of(
-        context,
-      ).copyWith(textScaler: TextScaler.linear(scale)),
+      data: MediaQuery.of(context)
+          .copyWith(textScaler: TextScaler.linear(scale)),
       child: app!,
     ),
     home: Scaffold(

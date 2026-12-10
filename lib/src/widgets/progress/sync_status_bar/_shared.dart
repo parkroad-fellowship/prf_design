@@ -7,7 +7,7 @@ import 'package:prf_design/src/widgets/progress/sync_status_bar/sync_status_bar.
 /// Fully resolved text and callbacks for one render of the bar.
 @immutable
 class SyncStatusData {
-  const SyncStatusData({
+  const new({
     required this.status,
     required this.title,
     required this.viewDetailsLabel,

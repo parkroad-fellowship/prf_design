@@ -3,7 +3,7 @@ import 'dart:math';
 /// String formatting utilities.
 class StringFormatter {
   // Private constructor to prevent instantiation
-  StringFormatter._();
+  new _();
 
   /// Get initials from a user name
   static String getUserNameInitials(String userName, {int maxInitials = 2}) {

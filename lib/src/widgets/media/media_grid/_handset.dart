@@ -5,7 +5,7 @@ import 'package:prf_design/src/widgets/media/media_grid/_shared.dart';
 
 /// Handset layout for PRFMediaGrid. Internal — prefer the parent widget.
 class PRFMediaGridHandset extends StatelessWidget {
-  const PRFMediaGridHandset({
+  const new({
     required this.itemCount,
     required this.itemBuilder,
     this.onAdd,

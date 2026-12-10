@@ -16,7 +16,7 @@ import 'package:prf_design/src/widgets/inputs/form_field_label/_tablet.dart';
 /// )
 /// ```
 class PRFFormFieldLabel extends StatelessWidget {
-  const PRFFormFieldLabel({
+  const new({
     required this.label,
     super.key,
     this.isRequired,

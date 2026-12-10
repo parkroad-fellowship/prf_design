@@ -30,7 +30,7 @@ import 'package:prf_design/src/widgets/cards/timeline_date_badge.dart';
 /// )
 /// ```
 class PRFTimelineMissionCard extends StatelessWidget {
-  const PRFTimelineMissionCard({
+  const new({
     required this.isLast,
     required this.startDate,
     required this.statusColor,
@@ -261,7 +261,7 @@ class PRFTimelineMissionCard extends StatelessWidget {
 }
 
 class _Header extends StatelessWidget {
-  const _Header({
+  const new({
     required this.statusColor,
     required this.statusText,
     required this.schoolName,
@@ -363,7 +363,7 @@ class _Header extends StatelessWidget {
 }
 
 class _InfoChip extends StatelessWidget {
-  const _InfoChip({
+  const new({
     required this.icon,
     required this.label,
     required this.value,
@@ -427,7 +427,7 @@ class _InfoChip extends StatelessWidget {
 }
 
 class _DateRangeView extends StatelessWidget {
-  const _DateRangeView({
+  const new({
     required this.datePrimaryText,
     required this.showActiveIndicator,
     required this.activeIndicatorColor,

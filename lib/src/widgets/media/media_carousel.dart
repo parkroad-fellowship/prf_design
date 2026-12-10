@@ -14,7 +14,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// PRFCarouselItem(url: video.url, isVideo: true)
 /// ```
 class PRFCarouselItem {
-  const PRFCarouselItem({required this.url, required this.isVideo, this.id});
+  const new({required this.url, required this.isVideo, this.id});
 
   /// Media URL.
   final String url;
@@ -46,7 +46,7 @@ class PRFCarouselItem {
 /// );
 /// ```
 class PRFMediaCarousel extends StatefulWidget {
-  const PRFMediaCarousel({
+  const new({
     required this.items,
     required this.initialIndex,
     this.onDelete,
@@ -226,7 +226,7 @@ class _PRFMediaCarouselState extends State<PRFMediaCarousel> {
 }
 
 class _TopBar extends StatelessWidget {
-  const _TopBar({
+  const new({
     required this.currentIndex,
     required this.totalCount,
     required this.onClose,
@@ -327,7 +327,7 @@ class _TopBar extends StatelessWidget {
 }
 
 class _ImagePage extends StatelessWidget {
-  const _ImagePage({required this.imageUrl, required this.errorText});
+  const new({required this.imageUrl, required this.errorText});
 
   final String imageUrl;
   final String errorText;

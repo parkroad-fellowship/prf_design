@@ -3,12 +3,7 @@ import 'package:prf_design/src/widgets/cards/action_card/_shared.dart';
 
 /// Tablet layout for PRFActionCard. Internal — prefer the parent widget.
 class PRFActionCardTablet extends StatelessWidget {
-  const PRFActionCardTablet({
-    required this.title,
-    required this.image,
-    this.onTap,
-    super.key,
-  });
+  const new({required this.title, required this.image, this.onTap, super.key});
 
   final String title;
   final Widget image;

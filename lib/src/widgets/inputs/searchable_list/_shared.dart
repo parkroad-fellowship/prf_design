@@ -6,7 +6,7 @@ import 'package:prf_design/src/widgets/inputs/searchable_list/_handset.dart';
 /// the outer layout (width, padding); this owns search, selection and results.
 /// Internal — prefer `PRFSearchableList`.
 class PRFSearchableListBody<T> extends StatefulWidget {
-  const PRFSearchableListBody({
+  const new({
     required this.entries,
     required this.onSelected,
     super.key,

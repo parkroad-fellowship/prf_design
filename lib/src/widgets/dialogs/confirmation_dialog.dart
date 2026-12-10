@@ -21,7 +21,7 @@ import 'package:prf_design/src/widgets/buttons/prf_button.dart';
 /// );
 /// ```
 class PRFConfirmationDialog extends StatelessWidget {
-  const PRFConfirmationDialog({
+  const new({
     required this.title,
     super.key,
     this.message,

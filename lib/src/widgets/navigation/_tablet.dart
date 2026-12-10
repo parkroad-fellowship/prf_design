@@ -3,7 +3,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Tablet layout for PRFNavBar. Internal — prefer the parent widget.
 class PRFNavBarTablet extends StatelessWidget {
-  const PRFNavBarTablet({
+  const new({
     required this.title,
     required this.centerTitle,
     super.key,

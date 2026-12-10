@@ -19,7 +19,7 @@ import 'package:prf_design/src/widgets/inputs/form_field_label/form_field_label.
 /// )
 /// ```
 class PRFFormSection extends StatelessWidget {
-  const PRFFormSection({
+  const new({
     required this.icon,
     required this.title,
     required this.child,

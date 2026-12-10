@@ -3,7 +3,7 @@ import 'package:prf_design/src/widgets/inputs/searchable_list/_shared.dart';
 
 /// A selectable search result with a stable [value] and searchable [label].
 class PRFSearchableListEntry<T> {
-  const PRFSearchableListEntry({required this.value, required this.label});
+  const new({required this.value, required this.label});
 
   /// The underlying value returned through `PRFSearchableList.onSelected`.
   final T value;
@@ -15,7 +15,7 @@ class PRFSearchableListEntry<T> {
 /// Handset layout for `PRFSearchableList`: full width. Internal — prefer the
 /// parent widget.
 class PRFSearchableListHandset<T> extends StatelessWidget {
-  const PRFSearchableListHandset({
+  const new({
     required this.entries,
     required this.onSelected,
     super.key,

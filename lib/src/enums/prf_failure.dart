@@ -16,7 +16,7 @@ import 'package:prf_design/src/enums/prf_error_type.dart';
 /// ```
 @immutable
 class PRFFailure implements Exception {
-  const PRFFailure({
+  const new({
     required this.message,
     this.statusCode,
     this.type = PRFErrorType.unknown,
@@ -28,7 +28,7 @@ class PRFFailure implements Exception {
   });
 
   /// Create a PRFFailure from an HTTP status code.
-  factory PRFFailure.fromStatusCode(
+  factory fromStatusCode(
     int statusCode,
     String message, [
     StackTrace? stackTrace,
@@ -52,7 +52,7 @@ class PRFFailure implements Exception {
   /// Detects network-related exceptions (SocketException, HttpException)
   /// by runtime type name to avoid a `dart:io` dependency, keeping this
   /// package compatible with Flutter web.
-  factory PRFFailure.fromException(Object error, [StackTrace? stackTrace]) {
+  factory fromException(Object error, [StackTrace? stackTrace]) {
     if (error is PRFFailure) {
       return error;
     }
@@ -86,7 +86,7 @@ class PRFFailure implements Exception {
   }
 
   /// Create a PRFFailure for no network connection.
-  factory PRFFailure.noConnection({StackTrace? stackTrace}) {
+  factory noConnection({StackTrace? stackTrace}) {
     return PRFFailure(
       message: 'No internet connection. Please check your network settings.',
       type: PRFErrorType.network,
@@ -96,7 +96,7 @@ class PRFFailure implements Exception {
   }
 
   /// Create a PRFFailure for timeout.
-  factory PRFFailure.timeout({StackTrace? stackTrace}) {
+  factory timeout({StackTrace? stackTrace}) {
     return PRFFailure(
       message: 'Request timed out. Please try again.',
       type: PRFErrorType.timeout,
@@ -105,7 +105,7 @@ class PRFFailure implements Exception {
   }
 
   /// Create a PRFFailure for authentication errors.
-  factory PRFFailure.authentication({
+  factory authentication({
     String message = 'Authentication failed. Please sign in again.',
     StackTrace? stackTrace,
   }) {
@@ -119,7 +119,7 @@ class PRFFailure implements Exception {
   }
 
   /// Create a PRFFailure for authorization errors.
-  factory PRFFailure.authorization({
+  factory authorization({
     String message = 'You do not have permission to perform this action.',
     StackTrace? stackTrace,
   }) {

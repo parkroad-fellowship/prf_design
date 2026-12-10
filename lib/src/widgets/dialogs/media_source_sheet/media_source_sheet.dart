@@ -20,7 +20,7 @@ enum PRFMediaSource {
 /// Localisable text for [PRFMediaSourceSheet]. English defaults.
 @immutable
 class PRFMediaSourceLabels {
-  const PRFMediaSourceLabels({
+  const new({
     this.title = 'Choose a source',
     this.camera = 'Camera',
     this.cameraDescription = 'Take a photo',
@@ -99,7 +99,7 @@ Future<PRFMediaSource?> showPRFMediaSourceSheet(
 /// Usually shown via [showPRFMediaSourceSheet]; use directly to embed the
 /// options in your own surface.
 class PRFMediaSourceSheet extends StatelessWidget {
-  const PRFMediaSourceSheet({
+  const new({
     required this.onSelected,
     this.sources = const [PRFMediaSource.camera, PRFMediaSource.gallery],
     this.labels = const PRFMediaSourceLabels(),

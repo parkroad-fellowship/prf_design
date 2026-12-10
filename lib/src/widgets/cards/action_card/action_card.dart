@@ -18,12 +18,7 @@ import 'package:prf_design/src/widgets/cards/action_card/_tablet.dart';
 /// )
 /// ```
 class PRFActionCard extends StatelessWidget {
-  const PRFActionCard({
-    required this.title,
-    required this.image,
-    super.key,
-    this.onTap,
-  });
+  const new({required this.title, required this.image, super.key, this.onTap});
 
   /// Caption rendered over the image.
   final String title;

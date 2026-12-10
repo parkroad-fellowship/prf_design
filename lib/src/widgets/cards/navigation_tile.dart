@@ -24,7 +24,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// )
 /// ```
 class PRFNavigationTile extends StatelessWidget {
-  const PRFNavigationTile({
+  const new({
     required this.title,
     required this.assetPath,
     required this.onTap,

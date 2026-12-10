@@ -9,7 +9,7 @@ import 'package:prf_design/src/theme/tokens/_index.dart';
 /// Immutable bundle of the public PRFListItemCard fields, passed to variants.
 @immutable
 class ListItemCardData {
-  const ListItemCardData({
+  const new({
     required this.title,
     required this.icon,
     required this.activeLabel,
@@ -141,10 +141,8 @@ Widget buildListItemStatusChip(
         Flexible(
           child: Text(
             label,
-            style: Theme.of(context).textTheme.labelMedium?.copyWith(
-              color: textColor,
-              fontWeight: FontWeight.w600,
-            ),
+            style: Theme.of(context).textTheme.labelMedium
+                ?.copyWith(color: textColor, fontWeight: FontWeight.w600),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),

@@ -4,7 +4,7 @@ import 'dart:ui';
 /// A utility class for debouncing function calls.
 class Debouncer {
   /// Creates a debouncer with the specified delay in milliseconds.
-  Debouncer({required this.milliseconds});
+  new({required this.milliseconds});
 
   /// The delay in milliseconds before executing the debounced function.
   final int milliseconds;

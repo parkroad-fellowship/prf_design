@@ -36,7 +36,7 @@ enum PRFNavBarActionVariant {
 /// )
 /// ```
 class PRFNavBarAction extends StatelessWidget {
-  const PRFNavBarAction({
+  const new({
     required this.label,
     required this.onPressed,
     this.icon,

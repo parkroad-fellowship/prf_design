@@ -1,7 +1,7 @@
 // Shared add-tile builder and animated media item builder
 // for PRFMediaGrid variants.
-import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
 
 Widget buildAddMediaTile(

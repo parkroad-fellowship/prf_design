@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/adaptive/prf_adaptive.dart';
 import 'package:prf_design/src/widgets/media/media_grid/_handset.dart';
 import 'package:prf_design/src/widgets/media/media_grid/_tablet.dart';

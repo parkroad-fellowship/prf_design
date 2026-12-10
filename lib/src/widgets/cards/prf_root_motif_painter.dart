@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// "The Living Root" brand motif: organic growth arcs rising across a dark
 /// surface, tipped with lime nodes.

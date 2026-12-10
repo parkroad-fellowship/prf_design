@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Rounded modal bottom sheet with a handle, title, close button and body.

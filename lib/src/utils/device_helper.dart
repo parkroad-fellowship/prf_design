@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show BuildContext, MediaQuery;
+import 'package:material_ui/material_ui.dart' show BuildContext, MediaQuery;
 import 'package:prf_design/src/theme/adaptive/prf_breakpoints.dart';
 
 /// Device type enumeration

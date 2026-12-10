@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/colors/_index.dart';
 import 'package:prf_design/src/theme/colors/prf_color_utils.dart';
 import 'package:prf_design/src/theme/tokens/prf_status_tokens.dart';

@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:typed_data';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pdfx/pdfx.dart';
 import 'package:prf_design/src/theme/_index.dart';
 import 'package:prf_design/src/widgets/progress/circular_progress_indicator.dart';

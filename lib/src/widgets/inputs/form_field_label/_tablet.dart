@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/widgets/inputs/form_field_label/_shared.dart';
 
 /// Tablet layout for PRFFormFieldLabel. Internal — prefer the parent widget.

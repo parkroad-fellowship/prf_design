@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
 
 /// Standard tablet split scaffold: centered max-width stage with a main

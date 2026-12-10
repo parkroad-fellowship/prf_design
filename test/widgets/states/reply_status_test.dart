@@ -1,7 +1,7 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/widgets/states/reply_status.dart';
 
 Widget _buildApp(Widget child) => MaterialApp(home: Scaffold(body: child));

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
 import 'package:prf_design/src/widgets/progress/linear_progress_indicator.dart';
 import 'package:prf_design/src/widgets/states/category_chips/_shared.dart';

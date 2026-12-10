@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/widgets/cards/action_card/_shared.dart';
 
 /// Tablet layout for PRFActionCard. Internal — prefer the parent widget.

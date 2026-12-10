@@ -1,5 +1,5 @@
 // Shared chip builder for PRFCategoryChips variants.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
 
 Widget buildCategoryChip(

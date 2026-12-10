@@ -1,6 +1,6 @@
 // Shared pure builders and helpers for PRFErrorView variants.
-import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:prf_design/src/enums/prf_error_type.dart';
 import 'package:prf_design/src/enums/prf_failure.dart';
 import 'package:prf_design/src/theme/tokens/_index.dart';
